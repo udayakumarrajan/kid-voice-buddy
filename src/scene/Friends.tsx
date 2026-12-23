@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { Figure } from "../character/Figure";
 import { CHARACTER_LIST, type CharacterArt, type CharacterId } from "../character/art";
 import { ScrollArea } from "./ScrollArea";
+import { CloseIcon } from "./icons";
 
 interface ButtonProps {
   art: CharacterArt;
@@ -42,6 +43,7 @@ export function FriendsPicker({ current, onPick, onClose }: PickerProps) {
           ))}
         </div>
       </ScrollArea>
+      <button type="button" className="friends-close" aria-label="Close" onClick={onClose}><CloseIcon /></button>
     </dialog>
   );
 }

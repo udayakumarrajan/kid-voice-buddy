@@ -15,3 +15,6 @@ export const MutedIcon = () => (
 export const StopIcon = () => (
   <Icon><rect x="18" y="18" width="28" height="28" rx="5" fill="currentColor" /></Icon>
 );
+export const CloseIcon = () => (
+  <Icon><path d="M 12 12 L 52 52 M 52 12 L 12 52" strokeWidth="9" /></Icon>
+);
