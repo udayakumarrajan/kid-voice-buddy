@@ -1,0 +1,21 @@
+{
+  "characters": [
+    {"id": "maya", "voice": "Samantha", "voiceId": "com.apple.voice.compact.en-US.Samantha", "wordsPerMinute": 150, "speedUp": 1.2, "hello": "Hi! I'm Maya, your cartoon friend. I love drawing and dancing. What do you love?"},
+    {"id": "pip", "voice": "Samantha", "voiceId": "com.apple.voice.compact.en-US.Samantha", "wordsPerMinute": 150, "speedUp": 1.14, "hello": "Hello! I'm Pip. I'm so happy to see you! What shall we talk about?"},
+    {"id": "dot", "voice": "Daniel", "voiceId": "com.apple.voice.super-compact.en-GB.Daniel", "wordsPerMinute": 145, "speedUp": 1.24, "hello": "Roar! I'm Dot the dinosaur. Do not worry, I only eat leaves!"},
+    {"id": "bolt", "voice": "Fred", "voiceId": "com.apple.speech.synthesis.voice.Fred", "wordsPerMinute": 145, "speedUp": 1.12, "hello": "Beep boop! I'm Bolt the robot. My buttons are ready to play!"},
+    {"id": "luna", "voice": "Tessa", "voiceId": "com.apple.voice.compact.en-ZA.Tessa", "wordsPerMinute": 145, "speedUp": 1.2, "hello": "Hi there! I'm Luna the unicorn. Shall we make some magic?"},
+    {"id": "scout", "voice": "Rishi", "voiceId": "com.apple.voice.super-compact.en-IN.Rishi", "wordsPerMinute": 145, "speedUp": 1.22, "hello": "Woof woof! I'm Scout. My nose can sniff out any mystery. What shall we find?"},
+    {"id": "truffle", "voice": "Karen", "voiceId": "com.apple.voice.super-compact.en-AU.Karen", "wordsPerMinute": 145, "speedUp": 1.2, "hello": "Oink oink! I'm Truffle. I grow the biggest carrots in the garden. Want to help?"}
+  ],
+  "replies": [
+    {"id": "joke", "topic": "joke", "mood": "silly", "text": "Why did the banana go to the doctor? Because it was not peeling well!"},
+    {"id": "joke2", "topic": "joke", "mood": "silly", "text": "What do you call a sleeping dinosaur? A dino snore!"},
+    {"id": "story", "topic": "story", "mood": "calm", "text": "Once upon a time, a tiny snail wanted to touch the moon. She climbed a very tall hill, and the moon said, hello, little friend!"},
+    {"id": "animal", "topic": "animal", "mood": "happy", "text": "Did you know? An octopus has three hearts and eight arms. That is a lot of hugs!"},
+    {"id": "count", "topic": "count", "mood": "happy", "text": "Let's count together! One, two, three, four, five. Wow, you did it!"},
+    {"id": "chat1", "topic": "chat", "mood": "happy", "text": "Ooh, that is a great question! Let me think about it with you."},
+    {"id": "chat2", "topic": "chat", "mood": "calm", "text": "I love talking with you. Tell me more about your day!"},
+    {"id": "tickle", "topic": "tickle", "mood": "silly", "text": "Hee hee hee! That tickles!"}
+  ]
+}

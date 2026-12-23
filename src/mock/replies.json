@@ -1,0 +1,4861 @@
+{
+ "pip": [
+  {
+   "id": "hello",
+   "topic": "hello",
+   "mood": "happy",
+   "text": "Hello! I'm Pip. I'm so happy to see you! What shall we talk about?",
+   "audio": "/voice/pip/hello.wav",
+   "duration": 4.384,
+   "words": [
+    {
+     "text": "Hello!",
+     "start": 0.018,
+     "end": 0.491
+    },
+    {
+     "text": "I'm",
+     "start": 0.644,
+     "end": 0.871
+    },
+    {
+     "text": "Pip.",
+     "start": 0.871,
+     "end": 1.167
+    },
+    {
+     "text": "I'm",
+     "start": 1.374,
+     "end": 1.573
+    },
+    {
+     "text": "so",
+     "start": 1.573,
+     "end": 1.795
+    },
+    {
+     "text": "happy",
+     "start": 1.795,
+     "end": 2.151
+    },
+    {
+     "text": "to",
+     "start": 2.151,
+     "end": 2.282
+    },
+    {
+     "text": "see",
+     "start": 2.282,
+     "end": 2.516
+    },
+    {
+     "text": "you!",
+     "start": 2.516,
+     "end": 2.833
+    },
+    {
+     "text": "What",
+     "start": 2.984,
+     "end": 3.189
+    },
+    {
+     "text": "shall",
+     "start": 3.189,
+     "end": 3.479
+    },
+    {
+     "text": "we",
+     "start": 3.479,
+     "end": 3.601
+    },
+    {
+     "text": "talk",
+     "start": 3.601,
+     "end": 3.91
+    },
+    {
+     "text": "about?",
+     "start": 3.91,
+     "end": 4.289
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "Why did the banana go to the doctor? Because it was not peeling well!",
+   "audio": "/voice/pip/joke.wav",
+   "duration": 3.687,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.009,
+     "end": 0.177
+    },
+    {
+     "text": "did",
+     "start": 0.177,
+     "end": 0.355
+    },
+    {
+     "text": "the",
+     "start": 0.355,
+     "end": 0.439
+    },
+    {
+     "text": "banana",
+     "start": 0.439,
+     "end": 0.841
+    },
+    {
+     "text": "go",
+     "start": 0.841,
+     "end": 1.047
+    },
+    {
+     "text": "to",
+     "start": 1.047,
+     "end": 1.178
+    },
+    {
+     "text": "the",
+     "start": 1.178,
+     "end": 1.291
+    },
+    {
+     "text": "doctor?",
+     "start": 1.291,
+     "end": 1.877
+    },
+    {
+     "text": "Because",
+     "start": 2.02,
+     "end": 2.385
+    },
+    {
+     "text": "it",
+     "start": 2.385,
+     "end": 2.516
+    },
+    {
+     "text": "was",
+     "start": 2.516,
+     "end": 2.685
+    },
+    {
+     "text": "not",
+     "start": 2.685,
+     "end": 2.911
+    },
+    {
+     "text": "peeling",
+     "start": 2.911,
+     "end": 3.274
+    },
+    {
+     "text": "well!",
+     "start": 3.274,
+     "end": 3.64
+    }
+   ]
+  },
+  {
+   "id": "joke2",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "What do you call a sleeping dinosaur? A dino snore!",
+   "audio": "/voice/pip/joke2.wav",
+   "duration": 3.249,
+   "words": [
+    {
+     "text": "What",
+     "start": 0,
+     "end": 0.122
+    },
+    {
+     "text": "do",
+     "start": 0.122,
+     "end": 0.299
+    },
+    {
+     "text": "you",
+     "start": 0.299,
+     "end": 0.459
+    },
+    {
+     "text": "call",
+     "start": 0.459,
+     "end": 0.739
+    },
+    {
+     "text": "a",
+     "start": 0.739,
+     "end": 0.788
+    },
+    {
+     "text": "sleeping",
+     "start": 0.788,
+     "end": 1.282
+    },
+    {
+     "text": "dinosaur?",
+     "start": 1.282,
+     "end": 2.018
+    },
+    {
+     "text": "A",
+     "start": 2.152,
+     "end": 2.246
+    },
+    {
+     "text": "dino",
+     "start": 2.246,
+     "end": 2.667
+    },
+    {
+     "text": "snore!",
+     "start": 2.667,
+     "end": 3.202
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "topic": "story",
+   "mood": "calm",
+   "text": "Once upon a time, a tiny snail wanted to touch the moon. She climbed a very tall hill, and the moon said, hello, little friend!",
+   "audio": "/voice/pip/story.wav",
+   "duration": 7.801,
+   "words": [
+    {
+     "text": "Once",
+     "start": 0.009,
+     "end": 0.243
+    },
+    {
+     "text": "upon",
+     "start": 0.243,
+     "end": 0.561
+    },
+    {
+     "text": "a",
+     "start": 0.561,
+     "end": 0.617
+    },
+    {
+     "text": "time,",
+     "start": 0.617,
+     "end": 1.158
+    },
+    {
+     "text": "a",
+     "start": 1.309,
+     "end": 1.366
+    },
+    {
+     "text": "tiny",
+     "start": 1.366,
+     "end": 1.749
+    },
+    {
+     "text": "snail",
+     "start": 1.749,
+     "end": 2.086
+    },
+    {
+     "text": "wanted",
+     "start": 2.086,
+     "end": 2.46
+    },
+    {
+     "text": "to",
+     "start": 2.46,
+     "end": 2.563
+    },
+    {
+     "text": "touch",
+     "start": 2.563,
+     "end": 2.891
+    },
+    {
+     "text": "the",
+     "start": 2.891,
+     "end": 2.976
+    },
+    {
+     "text": "moon.",
+     "start": 2.976,
+     "end": 3.36
+    },
+    {
+     "text": "She",
+     "start": 3.517,
+     "end": 3.733
+    },
+    {
+     "text": "climbed",
+     "start": 3.733,
+     "end": 4.126
+    },
+    {
+     "text": "a",
+     "start": 4.126,
+     "end": 4.191
+    },
+    {
+     "text": "very",
+     "start": 4.191,
+     "end": 4.5
+    },
+    {
+     "text": "tall",
+     "start": 4.5,
+     "end": 4.79
+    },
+    {
+     "text": "hill,",
+     "start": 4.79,
+     "end": 5.132
+    },
+    {
+     "text": "and",
+     "start": 5.286,
+     "end": 5.398
+    },
+    {
+     "text": "the",
+     "start": 5.398,
+     "end": 5.473
+    },
+    {
+     "text": "moon",
+     "start": 5.473,
+     "end": 5.735
+    },
+    {
+     "text": "said,",
+     "start": 5.735,
+     "end": 6.123
+    },
+    {
+     "text": "hello,",
+     "start": 6.306,
+     "end": 6.851
+    },
+    {
+     "text": "little",
+     "start": 7.007,
+     "end": 7.279
+    },
+    {
+     "text": "friend!",
+     "start": 7.279,
+     "end": 7.728
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "topic": "animal",
+   "mood": "happy",
+   "text": "Did you know? An octopus has three hearts and eight arms. That is a lot of hugs!",
+   "audio": "/voice/pip/animal.wav",
+   "duration": 4.433,
+   "words": [
+    {
+     "text": "Did",
+     "start": 0,
+     "end": 0.112
+    },
+    {
+     "text": "you",
+     "start": 0.112,
+     "end": 0.224
+    },
+    {
+     "text": "know?",
+     "start": 0.224,
+     "end": 0.632
+    },
+    {
+     "text": "An",
+     "start": 0.776,
+     "end": 0.927
+    },
+    {
+     "text": "octopus",
+     "start": 0.927,
+     "end": 1.489
+    },
+    {
+     "text": "has",
+     "start": 1.489,
+     "end": 1.675
+    },
+    {
+     "text": "three",
+     "start": 1.675,
+     "end": 1.881
+    },
+    {
+     "text": "hearts",
+     "start": 1.881,
+     "end": 2.18
+    },
+    {
+     "text": "and",
+     "start": 2.18,
+     "end": 2.311
+    },
+    {
+     "text": "eight",
+     "start": 2.311,
+     "end": 2.49
+    },
+    {
+     "text": "arms.",
+     "start": 2.49,
+     "end": 3.018
+    },
+    {
+     "text": "That",
+     "start": 3.181,
+     "end": 3.368
+    },
+    {
+     "text": "is",
+     "start": 3.368,
+     "end": 3.499
+    },
+    {
+     "text": "a",
+     "start": 3.499,
+     "end": 3.546
+    },
+    {
+     "text": "lot",
+     "start": 3.546,
+     "end": 3.762
+    },
+    {
+     "text": "of",
+     "start": 3.762,
+     "end": 3.855
+    },
+    {
+     "text": "hugs!",
+     "start": 3.855,
+     "end": 4.377
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "topic": "count",
+   "mood": "happy",
+   "text": "Let's count together! One, two, three, four, five. Wow, you did it!",
+   "audio": "/voice/pip/count.wav",
+   "duration": 5.349,
+   "words": [
+    {
+     "text": "Let's",
+     "start": 0.009,
+     "end": 0.205
+    },
+    {
+     "text": "count",
+     "start": 0.205,
+     "end": 0.514
+    },
+    {
+     "text": "together!",
+     "start": 0.514,
+     "end": 1.044
+    },
+    {
+     "text": "One,",
+     "start": 1.188,
+     "end": 1.632
+    },
+    {
+     "text": "two,",
+     "start": 1.786,
+     "end": 2.228
+    },
+    {
+     "text": "three,",
+     "start": 2.385,
+     "end": 2.833
+    },
+    {
+     "text": "four,",
+     "start": 2.994,
+     "end": 3.404
+    },
+    {
+     "text": "five.",
+     "start": 3.545,
+     "end": 3.991
+    },
+    {
+     "text": "Wow,",
+     "start": 4.172,
+     "end": 4.632
+    },
+    {
+     "text": "you",
+     "start": 4.79,
+     "end": 4.912
+    },
+    {
+     "text": "did",
+     "start": 4.912,
+     "end": 5.071
+    },
+    {
+     "text": "it!",
+     "start": 5.071,
+     "end": 5.246
+    }
+   ]
+  },
+  {
+   "id": "chat1",
+   "topic": "chat",
+   "mood": "happy",
+   "text": "Ooh, that is a great question! Let me think about it with you.",
+   "audio": "/voice/pip/chat1.wav",
+   "duration": 3.404,
+   "words": [
+    {
+     "text": "Ooh,",
+     "start": 0.009,
+     "end": 0.281
+    },
+    {
+     "text": "that",
+     "start": 0.363,
+     "end": 0.513
+    },
+    {
+     "text": "is",
+     "start": 0.513,
+     "end": 0.634
+    },
+    {
+     "text": "a",
+     "start": 0.634,
+     "end": 0.709
+    },
+    {
+     "text": "great",
+     "start": 0.709,
+     "end": 0.971
+    },
+    {
+     "text": "question!",
+     "start": 0.971,
+     "end": 1.667
+    },
+    {
+     "text": "Let",
+     "start": 1.757,
+     "end": 1.991
+    },
+    {
+     "text": "me",
+     "start": 1.991,
+     "end": 2.122
+    },
+    {
+     "text": "think",
+     "start": 2.122,
+     "end": 2.397
+    },
+    {
+     "text": "about",
+     "start": 2.397,
+     "end": 2.665
+    },
+    {
+     "text": "it",
+     "start": 2.665,
+     "end": 2.786
+    },
+    {
+     "text": "with",
+     "start": 2.786,
+     "end": 2.974
+    },
+    {
+     "text": "you.",
+     "start": 2.974,
+     "end": 3.36
+    }
+   ]
+  },
+  {
+   "id": "chat2",
+   "topic": "chat",
+   "mood": "calm",
+   "text": "I love talking with you. Tell me more about your day!",
+   "audio": "/voice/pip/chat2.wav",
+   "duration": 2.857,
+   "words": [
+    {
+     "text": "I",
+     "start": 0.009,
+     "end": 0.046
+    },
+    {
+     "text": "love",
+     "start": 0.046,
+     "end": 0.261
+    },
+    {
+     "text": "talking",
+     "start": 0.261,
+     "end": 0.701
+    },
+    {
+     "text": "with",
+     "start": 0.701,
+     "end": 0.87
+    },
+    {
+     "text": "you.",
+     "start": 0.87,
+     "end": 1.202
+    },
+    {
+     "text": "Tell",
+     "start": 1.337,
+     "end": 1.59
+    },
+    {
+     "text": "me",
+     "start": 1.59,
+     "end": 1.74
+    },
+    {
+     "text": "more",
+     "start": 1.74,
+     "end": 1.983
+    },
+    {
+     "text": "about",
+     "start": 1.983,
+     "end": 2.31
+    },
+    {
+     "text": "your",
+     "start": 2.31,
+     "end": 2.404
+    },
+    {
+     "text": "day!",
+     "start": 2.404,
+     "end": 2.807
+    }
+   ]
+  },
+  {
+   "id": "tickle",
+   "topic": "tickle",
+   "mood": "silly",
+   "text": "Hee hee hee! That tickles!",
+   "audio": "/voice/pip/tickle.wav",
+   "duration": 1.613,
+   "words": [
+    {
+     "text": "Hee",
+     "start": 0.035,
+     "end": 0.147
+    },
+    {
+     "text": "hee",
+     "start": 0.147,
+     "end": 0.316
+    },
+    {
+     "text": "hee!",
+     "start": 0.316,
+     "end": 0.649
+    },
+    {
+     "text": "That",
+     "start": 0.812,
+     "end": 1.018
+    },
+    {
+     "text": "tickles!",
+     "start": 1.018,
+     "end": 1.561
+    }
+   ]
+  }
+ ],
+ "dot": [
+  {
+   "id": "hello",
+   "topic": "hello",
+   "mood": "happy",
+   "text": "Roar! I'm Dot the dinosaur. Do not worry, I only eat leaves!",
+   "audio": "/voice/dot/hello.wav",
+   "duration": 3.999,
+   "words": [
+    {
+     "text": "Roar!",
+     "start": 0,
+     "end": 0.427
+    },
+    {
+     "text": "I'm",
+     "start": 0.55,
+     "end": 0.723
+    },
+    {
+     "text": "Dot",
+     "start": 0.723,
+     "end": 0.955
+    },
+    {
+     "text": "the",
+     "start": 0.955,
+     "end": 1.006
+    },
+    {
+     "text": "dinosaur.",
+     "start": 1.006,
+     "end": 1.702
+    },
+    {
+     "text": "Do",
+     "start": 1.832,
+     "end": 2.013
+    },
+    {
+     "text": "not",
+     "start": 2.013,
+     "end": 2.23
+    },
+    {
+     "text": "worry,",
+     "start": 2.23,
+     "end": 2.694
+    },
+    {
+     "text": "I",
+     "start": 2.815,
+     "end": 2.994
+    },
+    {
+     "text": "only",
+     "start": 2.994,
+     "end": 3.234
+    },
+    {
+     "text": "eat",
+     "start": 3.234,
+     "end": 3.432
+    },
+    {
+     "text": "leaves!",
+     "start": 3.432,
+     "end": 3.952
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "Why did the banana go to the doctor? Because it was not peeling well!",
+   "audio": "/voice/dot/joke.wav",
+   "duration": 3.484,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0,
+     "end": 0.167
+    },
+    {
+     "text": "did",
+     "start": 0.167,
+     "end": 0.37
+    },
+    {
+     "text": "the",
+     "start": 0.37,
+     "end": 0.43
+    },
+    {
+     "text": "banana",
+     "start": 0.43,
+     "end": 0.808
+    },
+    {
+     "text": "go",
+     "start": 0.808,
+     "end": 1.015
+    },
+    {
+     "text": "to",
+     "start": 1.015,
+     "end": 1.118
+    },
+    {
+     "text": "the",
+     "start": 1.118,
+     "end": 1.213
+    },
+    {
+     "text": "doctor?",
+     "start": 1.213,
+     "end": 1.734
+    },
+    {
+     "text": "Because",
+     "start": 1.841,
+     "end": 2.219
+    },
+    {
+     "text": "it",
+     "start": 2.219,
+     "end": 2.305
+    },
+    {
+     "text": "was",
+     "start": 2.305,
+     "end": 2.486
+    },
+    {
+     "text": "not",
+     "start": 2.486,
+     "end": 2.675
+    },
+    {
+     "text": "peeling",
+     "start": 2.675,
+     "end": 3.019
+    },
+    {
+     "text": "well!",
+     "start": 3.019,
+     "end": 3.452
+    }
+   ]
+  },
+  {
+   "id": "joke2",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "What do you call a sleeping dinosaur? A dino snore!",
+   "audio": "/voice/dot/joke2.wav",
+   "duration": 2.932,
+   "words": [
+    {
+     "text": "What",
+     "start": 0,
+     "end": 0.138
+    },
+    {
+     "text": "do",
+     "start": 0.138,
+     "end": 0.292
+    },
+    {
+     "text": "you",
+     "start": 0.292,
+     "end": 0.43
+    },
+    {
+     "text": "call",
+     "start": 0.43,
+     "end": 0.679
+    },
+    {
+     "text": "a",
+     "start": 0.679,
+     "end": 0.748
+    },
+    {
+     "text": "sleeping",
+     "start": 0.748,
+     "end": 1.187
+    },
+    {
+     "text": "dinosaur?",
+     "start": 1.187,
+     "end": 1.855
+    },
+    {
+     "text": "A",
+     "start": 1.978,
+     "end": 2.032
+    },
+    {
+     "text": "dino",
+     "start": 2.047,
+     "end": 2.348
+    },
+    {
+     "text": "snore!",
+     "start": 2.348,
+     "end": 2.903
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "topic": "story",
+   "mood": "calm",
+   "text": "Once upon a time, a tiny snail wanted to touch the moon. She climbed a very tall hill, and the moon said, hello, little friend!",
+   "audio": "/voice/dot/story.wav",
+   "duration": 7.576,
+   "words": [
+    {
+     "text": "Once",
+     "start": 0,
+     "end": 0.206
+    },
+    {
+     "text": "upon",
+     "start": 0.206,
+     "end": 0.43
+    },
+    {
+     "text": "a",
+     "start": 0.43,
+     "end": 0.473
+    },
+    {
+     "text": "time,",
+     "start": 0.473,
+     "end": 1.032
+    },
+    {
+     "text": "a",
+     "start": 1.161,
+     "end": 1.218
+    },
+    {
+     "text": "tiny",
+     "start": 1.222,
+     "end": 1.548
+    },
+    {
+     "text": "snail",
+     "start": 1.548,
+     "end": 1.901
+    },
+    {
+     "text": "wanted",
+     "start": 1.901,
+     "end": 2.245
+    },
+    {
+     "text": "to",
+     "start": 2.245,
+     "end": 2.331
+    },
+    {
+     "text": "touch",
+     "start": 2.331,
+     "end": 2.641
+    },
+    {
+     "text": "the",
+     "start": 2.641,
+     "end": 2.727
+    },
+    {
+     "text": "moon.",
+     "start": 2.727,
+     "end": 3.202
+    },
+    {
+     "text": "She",
+     "start": 3.329,
+     "end": 3.51
+    },
+    {
+     "text": "climbed",
+     "start": 3.51,
+     "end": 3.862
+    },
+    {
+     "text": "a",
+     "start": 3.862,
+     "end": 3.931
+    },
+    {
+     "text": "very",
+     "start": 3.931,
+     "end": 4.217
+    },
+    {
+     "text": "tall",
+     "start": 4.217,
+     "end": 4.49
+    },
+    {
+     "text": "hill,",
+     "start": 4.49,
+     "end": 4.944
+    },
+    {
+     "text": "and",
+     "start": 5.075,
+     "end": 5.195
+    },
+    {
+     "text": "the",
+     "start": 5.195,
+     "end": 5.256
+    },
+    {
+     "text": "moon",
+     "start": 5.256,
+     "end": 5.505
+    },
+    {
+     "text": "said,",
+     "start": 5.505,
+     "end": 5.895
+    },
+    {
+     "text": "hello,",
+     "start": 6.039,
+     "end": 6.556
+    },
+    {
+     "text": "little",
+     "start": 6.692,
+     "end": 6.985
+    },
+    {
+     "text": "friend!",
+     "start": 6.985,
+     "end": 7.516
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "topic": "animal",
+   "mood": "happy",
+   "text": "Did you know? An octopus has three hearts and eight arms. That is a lot of hugs!",
+   "audio": "/voice/dot/animal.wav",
+   "duration": 4.346,
+   "words": [
+    {
+     "text": "Did",
+     "start": 0,
+     "end": 0.137
+    },
+    {
+     "text": "you",
+     "start": 0.137,
+     "end": 0.224
+    },
+    {
+     "text": "know?",
+     "start": 0.224,
+     "end": 0.597
+    },
+    {
+     "text": "An",
+     "start": 0.705,
+     "end": 0.8
+    },
+    {
+     "text": "octopus",
+     "start": 0.8,
+     "end": 1.264
+    },
+    {
+     "text": "has",
+     "start": 1.264,
+     "end": 1.419
+    },
+    {
+     "text": "three",
+     "start": 1.419,
+     "end": 1.643
+    },
+    {
+     "text": "hearts",
+     "start": 1.643,
+     "end": 2.004
+    },
+    {
+     "text": "and",
+     "start": 2.004,
+     "end": 2.09
+    },
+    {
+     "text": "eight",
+     "start": 2.09,
+     "end": 2.236
+    },
+    {
+     "text": "arms.",
+     "start": 2.236,
+     "end": 2.863
+    },
+    {
+     "text": "That",
+     "start": 2.985,
+     "end": 3.2
+    },
+    {
+     "text": "is",
+     "start": 3.2,
+     "end": 3.329
+    },
+    {
+     "text": "a",
+     "start": 3.329,
+     "end": 3.38
+    },
+    {
+     "text": "lot",
+     "start": 3.38,
+     "end": 3.595
+    },
+    {
+     "text": "of",
+     "start": 3.595,
+     "end": 3.733
+    },
+    {
+     "text": "hugs!",
+     "start": 3.733,
+     "end": 4.306
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "topic": "count",
+   "mood": "happy",
+   "text": "Let's count together! One, two, three, four, five. Wow, you did it!",
+   "audio": "/voice/dot/count.wav",
+   "duration": 5.404,
+   "words": [
+    {
+     "text": "Let's",
+     "start": 0.008,
+     "end": 0.232
+    },
+    {
+     "text": "count",
+     "start": 0.232,
+     "end": 0.507
+    },
+    {
+     "text": "together!",
+     "start": 0.507,
+     "end": 1.048
+    },
+    {
+     "text": "One,",
+     "start": 1.169,
+     "end": 1.597
+    },
+    {
+     "text": "two,",
+     "start": 1.728,
+     "end": 2.194
+    },
+    {
+     "text": "three,",
+     "start": 2.331,
+     "end": 2.839
+    },
+    {
+     "text": "four,",
+     "start": 2.976,
+     "end": 3.46
+    },
+    {
+     "text": "five.",
+     "start": 3.586,
+     "end": 4.048
+    },
+    {
+     "text": "Wow,",
+     "start": 4.189,
+     "end": 4.661
+    },
+    {
+     "text": "you",
+     "start": 4.791,
+     "end": 4.885
+    },
+    {
+     "text": "did",
+     "start": 4.885,
+     "end": 5.083
+    },
+    {
+     "text": "it!",
+     "start": 5.083,
+     "end": 5.371
+    }
+   ]
+  },
+  {
+   "id": "chat1",
+   "topic": "chat",
+   "mood": "happy",
+   "text": "Ooh, that is a great question! Let me think about it with you.",
+   "audio": "/voice/dot/chat1.wav",
+   "duration": 3.344,
+   "words": [
+    {
+     "text": "Ooh,",
+     "start": 0,
+     "end": 0.194
+    },
+    {
+     "text": "that",
+     "start": 0.327,
+     "end": 0.482
+    },
+    {
+     "text": "is",
+     "start": 0.482,
+     "end": 0.611
+    },
+    {
+     "text": "a",
+     "start": 0.611,
+     "end": 0.662
+    },
+    {
+     "text": "great",
+     "start": 0.662,
+     "end": 0.955
+    },
+    {
+     "text": "question!",
+     "start": 0.955,
+     "end": 1.589
+    },
+    {
+     "text": "Let",
+     "start": 1.72,
+     "end": 1.961
+    },
+    {
+     "text": "me",
+     "start": 1.961,
+     "end": 2.09
+    },
+    {
+     "text": "think",
+     "start": 2.09,
+     "end": 2.374
+    },
+    {
+     "text": "about",
+     "start": 2.374,
+     "end": 2.658
+    },
+    {
+     "text": "it",
+     "start": 2.658,
+     "end": 2.762
+    },
+    {
+     "text": "with",
+     "start": 2.762,
+     "end": 2.899
+    },
+    {
+     "text": "you.",
+     "start": 2.899,
+     "end": 3.315
+    }
+   ]
+  },
+  {
+   "id": "chat2",
+   "topic": "chat",
+   "mood": "calm",
+   "text": "I love talking with you. Tell me more about your day!",
+   "audio": "/voice/dot/chat2.wav",
+   "duration": 2.803,
+   "words": [
+    {
+     "text": "I",
+     "start": 0,
+     "end": 0.06
+    },
+    {
+     "text": "love",
+     "start": 0.06,
+     "end": 0.258
+    },
+    {
+     "text": "talking",
+     "start": 0.258,
+     "end": 0.662
+    },
+    {
+     "text": "with",
+     "start": 0.662,
+     "end": 0.783
+    },
+    {
+     "text": "you.",
+     "start": 0.783,
+     "end": 1.202
+    },
+    {
+     "text": "Tell",
+     "start": 1.316,
+     "end": 1.565
+    },
+    {
+     "text": "me",
+     "start": 1.565,
+     "end": 1.694
+    },
+    {
+     "text": "more",
+     "start": 1.694,
+     "end": 1.945
+    },
+    {
+     "text": "about",
+     "start": 1.945,
+     "end": 2.228
+    },
+    {
+     "text": "your",
+     "start": 2.228,
+     "end": 2.331
+    },
+    {
+     "text": "day!",
+     "start": 2.331,
+     "end": 2.774
+    }
+   ]
+  },
+  {
+   "id": "tickle",
+   "topic": "tickle",
+   "mood": "silly",
+   "text": "Hee hee hee! That tickles!",
+   "audio": "/voice/dot/tickle.wav",
+   "duration": 1.805,
+   "words": [
+    {
+     "text": "Hee",
+     "start": 0.032,
+     "end": 0.161
+    },
+    {
+     "text": "hee",
+     "start": 0.161,
+     "end": 0.344
+    },
+    {
+     "text": "hee!",
+     "start": 0.344,
+     "end": 0.75
+    },
+    {
+     "text": "That",
+     "start": 0.936,
+     "end": 1.159
+    },
+    {
+     "text": "tickles!",
+     "start": 1.159,
+     "end": 1.774
+    }
+   ]
+  }
+ ],
+ "bolt": [
+  {
+   "id": "hello",
+   "topic": "hello",
+   "mood": "happy",
+   "text": "Beep boop! I'm Bolt the robot. My buttons are ready to play!",
+   "audio": "/voice/bolt/hello.wav",
+   "duration": 4.978,
+   "words": [
+    {
+     "text": "Beep",
+     "start": 0,
+     "end": 0.134
+    },
+    {
+     "text": "boop!",
+     "start": 0.171,
+     "end": 0.661
+    },
+    {
+     "text": "I'm",
+     "start": 1.106,
+     "end": 1.295
+    },
+    {
+     "text": "Bolt",
+     "start": 1.295,
+     "end": 1.589
+    },
+    {
+     "text": "the",
+     "start": 1.6,
+     "end": 1.724
+    },
+    {
+     "text": "robot.",
+     "start": 1.724,
+     "end": 2.348
+    },
+    {
+     "text": "My",
+     "start": 2.791,
+     "end": 2.962
+    },
+    {
+     "text": "buttons",
+     "start": 2.962,
+     "end": 3.4
+    },
+    {
+     "text": "are",
+     "start": 3.4,
+     "end": 3.524
+    },
+    {
+     "text": "ready",
+     "start": 3.524,
+     "end": 3.85
+    },
+    {
+     "text": "to",
+     "start": 3.85,
+     "end": 4
+    },
+    {
+     "text": "play!",
+     "start": 4,
+     "end": 4.482
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "Why did the banana go to the doctor? Because it was not peeling well!",
+   "audio": "/voice/bolt/joke.wav",
+   "duration": 4.801,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0,
+     "end": 0.171
+    },
+    {
+     "text": "did",
+     "start": 0.171,
+     "end": 0.41
+    },
+    {
+     "text": "the",
+     "start": 0.41,
+     "end": 0.505
+    },
+    {
+     "text": "banana",
+     "start": 0.505,
+     "end": 0.914
+    },
+    {
+     "text": "go",
+     "start": 0.914,
+     "end": 1.172
+    },
+    {
+     "text": "to",
+     "start": 1.172,
+     "end": 1.314
+    },
+    {
+     "text": "the",
+     "start": 1.314,
+     "end": 1.419
+    },
+    {
+     "text": "doctor?",
+     "start": 1.419,
+     "end": 2.071
+    },
+    {
+     "text": "Because",
+     "start": 2.438,
+     "end": 2.867
+    },
+    {
+     "text": "it",
+     "start": 2.867,
+     "end": 2.981
+    },
+    {
+     "text": "was",
+     "start": 2.981,
+     "end": 3.171
+    },
+    {
+     "text": "not",
+     "start": 3.171,
+     "end": 3.431
+    },
+    {
+     "text": "peeling",
+     "start": 3.431,
+     "end": 3.831
+    },
+    {
+     "text": "well!",
+     "start": 3.831,
+     "end": 4.304
+    }
+   ]
+  },
+  {
+   "id": "joke2",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "What do you call a sleeping dinosaur? A dino snore!",
+   "audio": "/voice/bolt/joke2.wav",
+   "duration": 3.899,
+   "words": [
+    {
+     "text": "What",
+     "start": 0,
+     "end": 0.152
+    },
+    {
+     "text": "do",
+     "start": 0.152,
+     "end": 0.295
+    },
+    {
+     "text": "you",
+     "start": 0.295,
+     "end": 0.4
+    },
+    {
+     "text": "call",
+     "start": 0.4,
+     "end": 0.743
+    },
+    {
+     "text": "a",
+     "start": 0.743,
+     "end": 0.79
+    },
+    {
+     "text": "sleeping",
+     "start": 0.79,
+     "end": 1.295
+    },
+    {
+     "text": "dinosaur?",
+     "start": 1.295,
+     "end": 2.036
+    },
+    {
+     "text": "A",
+     "start": 2.41,
+     "end": 2.464
+    },
+    {
+     "text": "dino",
+     "start": 2.467,
+     "end": 2.81
+    },
+    {
+     "text": "snore!",
+     "start": 2.81,
+     "end": 3.411
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "topic": "story",
+   "mood": "calm",
+   "text": "Once upon a time, a tiny snail wanted to touch the moon. She climbed a very tall hill, and the moon said, hello, little friend!",
+   "audio": "/voice/bolt/story.wav",
+   "duration": 8.895,
+   "words": [
+    {
+     "text": "Once",
+     "start": 0,
+     "end": 0.229
+    },
+    {
+     "text": "upon",
+     "start": 0.229,
+     "end": 0.533
+    },
+    {
+     "text": "a",
+     "start": 0.533,
+     "end": 0.59
+    },
+    {
+     "text": "time,",
+     "start": 0.59,
+     "end": 1.188
+    },
+    {
+     "text": "a",
+     "start": 1.305,
+     "end": 1.352
+    },
+    {
+     "text": "tiny",
+     "start": 1.352,
+     "end": 1.753
+    },
+    {
+     "text": "snail",
+     "start": 1.753,
+     "end": 2.067
+    },
+    {
+     "text": "wanted",
+     "start": 2.067,
+     "end": 2.467
+    },
+    {
+     "text": "to",
+     "start": 2.467,
+     "end": 2.59
+    },
+    {
+     "text": "touch",
+     "start": 2.59,
+     "end": 2.893
+    },
+    {
+     "text": "the",
+     "start": 2.896,
+     "end": 2.991
+    },
+    {
+     "text": "moon.",
+     "start": 2.991,
+     "end": 3.5
+    },
+    {
+     "text": "She",
+     "start": 3.876,
+     "end": 4.038
+    },
+    {
+     "text": "climbed",
+     "start": 4.038,
+     "end": 4.476
+    },
+    {
+     "text": "a",
+     "start": 4.476,
+     "end": 4.524
+    },
+    {
+     "text": "very",
+     "start": 4.524,
+     "end": 4.848
+    },
+    {
+     "text": "tall",
+     "start": 4.848,
+     "end": 5.162
+    },
+    {
+     "text": "hill,",
+     "start": 5.162,
+     "end": 5.616
+    },
+    {
+     "text": "and",
+     "start": 5.743,
+     "end": 5.838
+    },
+    {
+     "text": "the",
+     "start": 5.838,
+     "end": 5.935
+    },
+    {
+     "text": "moon",
+     "start": 5.935,
+     "end": 6.143
+    },
+    {
+     "text": "said,",
+     "start": 6.143,
+     "end": 6.634
+    },
+    {
+     "text": "hello,",
+     "start": 6.638,
+     "end": 7.25
+    },
+    {
+     "text": "little",
+     "start": 7.382,
+     "end": 7.752
+    },
+    {
+     "text": "friend!",
+     "start": 7.752,
+     "end": 8.393
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "topic": "animal",
+   "mood": "happy",
+   "text": "Did you know? An octopus has three hearts and eight arms. That is a lot of hugs!",
+   "audio": "/voice/bolt/animal.wav",
+   "duration": 5.939,
+   "words": [
+    {
+     "text": "Did",
+     "start": 0,
+     "end": 0.143
+    },
+    {
+     "text": "you",
+     "start": 0.143,
+     "end": 0.248
+    },
+    {
+     "text": "know?",
+     "start": 0.248,
+     "end": 0.67
+    },
+    {
+     "text": "An",
+     "start": 1.086,
+     "end": 1.209
+    },
+    {
+     "text": "octopus",
+     "start": 1.209,
+     "end": 1.819
+    },
+    {
+     "text": "has",
+     "start": 1.819,
+     "end": 2.01
+    },
+    {
+     "text": "three",
+     "start": 2.01,
+     "end": 2.24
+    },
+    {
+     "text": "hearts",
+     "start": 2.24,
+     "end": 2.676
+    },
+    {
+     "text": "and",
+     "start": 2.676,
+     "end": 2.79
+    },
+    {
+     "text": "eight",
+     "start": 2.79,
+     "end": 3.019
+    },
+    {
+     "text": "arms.",
+     "start": 3.019,
+     "end": 3.598
+    },
+    {
+     "text": "That",
+     "start": 4.028,
+     "end": 4.229
+    },
+    {
+     "text": "is",
+     "start": 4.229,
+     "end": 4.383
+    },
+    {
+     "text": "a",
+     "start": 4.383,
+     "end": 4.429
+    },
+    {
+     "text": "lot",
+     "start": 4.429,
+     "end": 4.732
+    },
+    {
+     "text": "of",
+     "start": 4.762,
+     "end": 4.914
+    },
+    {
+     "text": "hugs!",
+     "start": 4.914,
+     "end": 5.437
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "topic": "count",
+   "mood": "happy",
+   "text": "Let's count together! One, two, three, four, five. Wow, you did it!",
+   "audio": "/voice/bolt/count.wav",
+   "duration": 6.926,
+   "words": [
+    {
+     "text": "Let's",
+     "start": 0,
+     "end": 0.152
+    },
+    {
+     "text": "count",
+     "start": 0.171,
+     "end": 0.514
+    },
+    {
+     "text": "together!",
+     "start": 0.514,
+     "end": 1.312
+    },
+    {
+     "text": "One,",
+     "start": 1.676,
+     "end": 2.2
+    },
+    {
+     "text": "two,",
+     "start": 2.2,
+     "end": 2.733
+    },
+    {
+     "text": "three,",
+     "start": 2.733,
+     "end": 3.238
+    },
+    {
+     "text": "four,",
+     "start": 3.238,
+     "end": 3.809
+    },
+    {
+     "text": "five.",
+     "start": 3.809,
+     "end": 4.545
+    },
+    {
+     "text": "Wow,",
+     "start": 4.923,
+     "end": 5.464
+    },
+    {
+     "text": "you",
+     "start": 5.581,
+     "end": 5.695
+    },
+    {
+     "text": "did",
+     "start": 5.695,
+     "end": 6.066
+    },
+    {
+     "text": "it!",
+     "start": 6.066,
+     "end": 6.429
+    }
+   ]
+  },
+  {
+   "id": "chat1",
+   "topic": "chat",
+   "mood": "happy",
+   "text": "Ooh, that is a great question! Let me think about it with you.",
+   "audio": "/voice/bolt/chat1.wav",
+   "duration": 4.521,
+   "words": [
+    {
+     "text": "Ooh,",
+     "start": 0,
+     "end": 0.348
+    },
+    {
+     "text": "that",
+     "start": 0.467,
+     "end": 0.657
+    },
+    {
+     "text": "is",
+     "start": 0.657,
+     "end": 0.82
+    },
+    {
+     "text": "a",
+     "start": 0.82,
+     "end": 0.867
+    },
+    {
+     "text": "great",
+     "start": 0.867,
+     "end": 1.2
+    },
+    {
+     "text": "question!",
+     "start": 1.2,
+     "end": 1.991
+    },
+    {
+     "text": "Let",
+     "start": 2.371,
+     "end": 2.552
+    },
+    {
+     "text": "me",
+     "start": 2.552,
+     "end": 2.667
+    },
+    {
+     "text": "think",
+     "start": 2.667,
+     "end": 2.971
+    },
+    {
+     "text": "about",
+     "start": 2.971,
+     "end": 3.305
+    },
+    {
+     "text": "it",
+     "start": 3.305,
+     "end": 3.457
+    },
+    {
+     "text": "with",
+     "start": 3.457,
+     "end": 3.638
+    },
+    {
+     "text": "you.",
+     "start": 3.638,
+     "end": 4.027
+    }
+   ]
+  },
+  {
+   "id": "chat2",
+   "topic": "chat",
+   "mood": "calm",
+   "text": "I love talking with you. Tell me more about your day!",
+   "audio": "/voice/bolt/chat2.wav",
+   "duration": 3.868,
+   "words": [
+    {
+     "text": "I",
+     "start": 0,
+     "end": 0.019
+    },
+    {
+     "text": "love",
+     "start": 0.019,
+     "end": 0.305
+    },
+    {
+     "text": "talking",
+     "start": 0.305,
+     "end": 0.781
+    },
+    {
+     "text": "with",
+     "start": 0.781,
+     "end": 0.981
+    },
+    {
+     "text": "you.",
+     "start": 0.981,
+     "end": 1.375
+    },
+    {
+     "text": "Tell",
+     "start": 1.752,
+     "end": 2.01
+    },
+    {
+     "text": "me",
+     "start": 2.01,
+     "end": 2.124
+    },
+    {
+     "text": "more",
+     "start": 2.124,
+     "end": 2.409
+    },
+    {
+     "text": "about",
+     "start": 2.409,
+     "end": 2.724
+    },
+    {
+     "text": "your",
+     "start": 2.724,
+     "end": 2.895
+    },
+    {
+     "text": "day!",
+     "start": 2.895,
+     "end": 3.375
+    }
+   ]
+  },
+  {
+   "id": "tickle",
+   "topic": "tickle",
+   "mood": "silly",
+   "text": "Hee hee hee! That tickles!",
+   "audio": "/voice/bolt/tickle.wav",
+   "duration": 2.514,
+   "words": [
+    {
+     "text": "Hee",
+     "start": 0,
+     "end": 0.19
+    },
+    {
+     "text": "hee",
+     "start": 0.19,
+     "end": 0.343
+    },
+    {
+     "text": "hee!",
+     "start": 0.343,
+     "end": 0.714
+    },
+    {
+     "text": "That",
+     "start": 1.076,
+     "end": 1.238
+    },
+    {
+     "text": "tickles!",
+     "start": 1.238,
+     "end": 2.018
+    }
+   ]
+  }
+ ],
+ "luna": [
+  {
+   "id": "hello",
+   "topic": "hello",
+   "mood": "happy",
+   "text": "Hi there! I'm Luna the unicorn. Shall we make some magic?",
+   "audio": "/voice/luna/hello.wav",
+   "duration": 3.788,
+   "words": [
+    {
+     "text": "Hi",
+     "start": 0.017,
+     "end": 0.203
+    },
+    {
+     "text": "there!",
+     "start": 0.203,
+     "end": 0.583
+    },
+    {
+     "text": "I'm",
+     "start": 0.737,
+     "end": 0.968
+    },
+    {
+     "text": "Luna",
+     "start": 0.968,
+     "end": 1.288
+    },
+    {
+     "text": "the",
+     "start": 1.288,
+     "end": 1.386
+    },
+    {
+     "text": "unicorn.",
+     "start": 1.386,
+     "end": 2.092
+    },
+    {
+     "text": "Shall",
+     "start": 2.257,
+     "end": 2.568
+    },
+    {
+     "text": "we",
+     "start": 2.568,
+     "end": 2.719
+    },
+    {
+     "text": "make",
+     "start": 2.719,
+     "end": 2.994
+    },
+    {
+     "text": "some",
+     "start": 2.994,
+     "end": 3.199
+    },
+    {
+     "text": "magic?",
+     "start": 3.199,
+     "end": 3.625
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "Why did the banana go to the doctor? Because it was not peeling well!",
+   "audio": "/voice/luna/joke.wav",
+   "duration": 3.948,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0,
+     "end": 0.187
+    },
+    {
+     "text": "did",
+     "start": 0.187,
+     "end": 0.418
+    },
+    {
+     "text": "the",
+     "start": 0.418,
+     "end": 0.498
+    },
+    {
+     "text": "banana",
+     "start": 0.498,
+     "end": 0.978
+    },
+    {
+     "text": "go",
+     "start": 0.978,
+     "end": 1.173
+    },
+    {
+     "text": "to",
+     "start": 1.173,
+     "end": 1.333
+    },
+    {
+     "text": "the",
+     "start": 1.333,
+     "end": 1.422
+    },
+    {
+     "text": "doctor?",
+     "start": 1.422,
+     "end": 1.983
+    },
+    {
+     "text": "Because",
+     "start": 2.124,
+     "end": 2.471
+    },
+    {
+     "text": "it",
+     "start": 2.471,
+     "end": 2.606
+    },
+    {
+     "text": "was",
+     "start": 2.606,
+     "end": 2.809
+    },
+    {
+     "text": "not",
+     "start": 2.809,
+     "end": 3.067
+    },
+    {
+     "text": "peeling",
+     "start": 3.067,
+     "end": 3.46
+    },
+    {
+     "text": "well!",
+     "start": 3.46,
+     "end": 3.9
+    }
+   ]
+  },
+  {
+   "id": "joke2",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "What do you call a sleeping dinosaur? A dino snore!",
+   "audio": "/voice/luna/joke2.wav",
+   "duration": 3.32,
+   "words": [
+    {
+     "text": "What",
+     "start": 0,
+     "end": 0.233
+    },
+    {
+     "text": "do",
+     "start": 0.239,
+     "end": 0.382
+    },
+    {
+     "text": "you",
+     "start": 0.382,
+     "end": 0.568
+    },
+    {
+     "text": "call",
+     "start": 0.568,
+     "end": 0.87
+    },
+    {
+     "text": "a",
+     "start": 0.87,
+     "end": 0.915
+    },
+    {
+     "text": "sleeping",
+     "start": 0.915,
+     "end": 1.431
+    },
+    {
+     "text": "dinosaur?",
+     "start": 1.431,
+     "end": 2.15
+    },
+    {
+     "text": "A",
+     "start": 2.275,
+     "end": 2.325
+    },
+    {
+     "text": "dino",
+     "start": 2.356,
+     "end": 2.728
+    },
+    {
+     "text": "snore!",
+     "start": 2.728,
+     "end": 3.283
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "topic": "story",
+   "mood": "calm",
+   "text": "Once upon a time, a tiny snail wanted to touch the moon. She climbed a very tall hill, and the moon said, hello, little friend!",
+   "audio": "/voice/luna/story.wav",
+   "duration": 8.38,
+   "words": [
+    {
+     "text": "Once",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "upon",
+     "start": 0.32,
+     "end": 0.578
+    },
+    {
+     "text": "a",
+     "start": 0.578,
+     "end": 0.631
+    },
+    {
+     "text": "time,",
+     "start": 0.631,
+     "end": 1.183
+    },
+    {
+     "text": "a",
+     "start": 1.324,
+     "end": 1.378
+    },
+    {
+     "text": "tiny",
+     "start": 1.378,
+     "end": 1.823
+    },
+    {
+     "text": "snail",
+     "start": 1.823,
+     "end": 2.249
+    },
+    {
+     "text": "wanted",
+     "start": 2.249,
+     "end": 2.684
+    },
+    {
+     "text": "to",
+     "start": 2.684,
+     "end": 2.782
+    },
+    {
+     "text": "touch",
+     "start": 2.782,
+     "end": 3.138
+    },
+    {
+     "text": "the",
+     "start": 3.138,
+     "end": 3.218
+    },
+    {
+     "text": "moon.",
+     "start": 3.218,
+     "end": 3.675
+    },
+    {
+     "text": "She",
+     "start": 3.822,
+     "end": 4.028
+    },
+    {
+     "text": "climbed",
+     "start": 4.028,
+     "end": 4.515
+    },
+    {
+     "text": "a",
+     "start": 4.515,
+     "end": 4.569
+    },
+    {
+     "text": "very",
+     "start": 4.569,
+     "end": 4.898
+    },
+    {
+     "text": "tall",
+     "start": 4.898,
+     "end": 5.183
+    },
+    {
+     "text": "hill,",
+     "start": 5.183,
+     "end": 5.592
+    },
+    {
+     "text": "and",
+     "start": 5.742,
+     "end": 5.917
+    },
+    {
+     "text": "the",
+     "start": 5.917,
+     "end": 5.973
+    },
+    {
+     "text": "moon",
+     "start": 5.973,
+     "end": 6.275
+    },
+    {
+     "text": "said,",
+     "start": 6.275,
+     "end": 6.667
+    },
+    {
+     "text": "hello,",
+     "start": 6.845,
+     "end": 7.342
+    },
+    {
+     "text": "little",
+     "start": 7.504,
+     "end": 7.813
+    },
+    {
+     "text": "friend!",
+     "start": 7.813,
+     "end": 8.292
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "topic": "animal",
+   "mood": "happy",
+   "text": "Did you know? An octopus has three hearts and eight arms. That is a lot of hugs!",
+   "audio": "/voice/luna/animal.wav",
+   "duration": 4.871,
+   "words": [
+    {
+     "text": "Did",
+     "start": 0.025,
+     "end": 0.158
+    },
+    {
+     "text": "you",
+     "start": 0.158,
+     "end": 0.345
+    },
+    {
+     "text": "know?",
+     "start": 0.345,
+     "end": 0.758
+    },
+    {
+     "text": "An",
+     "start": 0.932,
+     "end": 1.065
+    },
+    {
+     "text": "octopus",
+     "start": 1.065,
+     "end": 1.616
+    },
+    {
+     "text": "has",
+     "start": 1.616,
+     "end": 1.829
+    },
+    {
+     "text": "three",
+     "start": 1.829,
+     "end": 2.096
+    },
+    {
+     "text": "hearts",
+     "start": 2.096,
+     "end": 2.452
+    },
+    {
+     "text": "and",
+     "start": 2.452,
+     "end": 2.683
+    },
+    {
+     "text": "eight",
+     "start": 2.683,
+     "end": 2.932
+    },
+    {
+     "text": "arms.",
+     "start": 2.932,
+     "end": 3.367
+    },
+    {
+     "text": "That",
+     "start": 3.554,
+     "end": 3.829
+    },
+    {
+     "text": "is",
+     "start": 3.829,
+     "end": 3.99
+    },
+    {
+     "text": "a",
+     "start": 3.99,
+     "end": 4.025
+    },
+    {
+     "text": "lot",
+     "start": 4.025,
+     "end": 4.283
+    },
+    {
+     "text": "of",
+     "start": 4.283,
+     "end": 4.372
+    },
+    {
+     "text": "hugs!",
+     "start": 4.372,
+     "end": 4.808
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "topic": "count",
+   "mood": "happy",
+   "text": "Let's count together! One, two, three, four, five. Wow, you did it!",
+   "audio": "/voice/luna/count.wav",
+   "duration": 5.702,
+   "words": [
+    {
+     "text": "Let's",
+     "start": 0,
+     "end": 0.249
+    },
+    {
+     "text": "count",
+     "start": 0.249,
+     "end": 0.613
+    },
+    {
+     "text": "together!",
+     "start": 0.613,
+     "end": 1.175
+    },
+    {
+     "text": "One,",
+     "start": 1.316,
+     "end": 1.742
+    },
+    {
+     "text": "two,",
+     "start": 1.875,
+     "end": 2.283
+    },
+    {
+     "text": "three,",
+     "start": 2.427,
+     "end": 2.908
+    },
+    {
+     "text": "four,",
+     "start": 3.04,
+     "end": 3.533
+    },
+    {
+     "text": "five.",
+     "start": 3.68,
+     "end": 4.208
+    },
+    {
+     "text": "Wow,",
+     "start": 4.355,
+     "end": 4.808
+    },
+    {
+     "text": "you",
+     "start": 4.96,
+     "end": 5.147
+    },
+    {
+     "text": "did",
+     "start": 5.147,
+     "end": 5.369
+    },
+    {
+     "text": "it!",
+     "start": 5.369,
+     "end": 5.617
+    }
+   ]
+  },
+  {
+   "id": "chat1",
+   "topic": "chat",
+   "mood": "happy",
+   "text": "Ooh, that is a great question! Let me think about it with you.",
+   "audio": "/voice/luna/chat1.wav",
+   "duration": 3.982,
+   "words": [
+    {
+     "text": "Ooh,",
+     "start": 0,
+     "end": 0.333
+    },
+    {
+     "text": "that",
+     "start": 0.481,
+     "end": 0.729
+    },
+    {
+     "text": "is",
+     "start": 0.729,
+     "end": 0.891
+    },
+    {
+     "text": "a",
+     "start": 0.891,
+     "end": 0.933
+    },
+    {
+     "text": "great",
+     "start": 0.933,
+     "end": 1.289
+    },
+    {
+     "text": "question!",
+     "start": 1.289,
+     "end": 1.933
+    },
+    {
+     "text": "Let",
+     "start": 2.08,
+     "end": 2.347
+    },
+    {
+     "text": "me",
+     "start": 2.347,
+     "end": 2.498
+    },
+    {
+     "text": "think",
+     "start": 2.498,
+     "end": 2.836
+    },
+    {
+     "text": "about",
+     "start": 2.836,
+     "end": 3.209
+    },
+    {
+     "text": "it",
+     "start": 3.209,
+     "end": 3.342
+    },
+    {
+     "text": "with",
+     "start": 3.342,
+     "end": 3.503
+    },
+    {
+     "text": "you.",
+     "start": 3.503,
+     "end": 3.933
+    }
+   ]
+  },
+  {
+   "id": "chat2",
+   "topic": "chat",
+   "mood": "calm",
+   "text": "I love talking with you. Tell me more about your day!",
+   "audio": "/voice/luna/chat2.wav",
+   "duration": 3.208,
+   "words": [
+    {
+     "text": "I",
+     "start": 0,
+     "end": 0.062
+    },
+    {
+     "text": "love",
+     "start": 0.062,
+     "end": 0.302
+    },
+    {
+     "text": "talking",
+     "start": 0.302,
+     "end": 0.774
+    },
+    {
+     "text": "with",
+     "start": 0.774,
+     "end": 0.933
+    },
+    {
+     "text": "you.",
+     "start": 0.933,
+     "end": 1.375
+    },
+    {
+     "text": "Tell",
+     "start": 1.511,
+     "end": 1.769
+    },
+    {
+     "text": "me",
+     "start": 1.769,
+     "end": 1.947
+    },
+    {
+     "text": "more",
+     "start": 1.947,
+     "end": 2.213
+    },
+    {
+     "text": "about",
+     "start": 2.213,
+     "end": 2.631
+    },
+    {
+     "text": "your",
+     "start": 2.631,
+     "end": 2.755
+    },
+    {
+     "text": "day!",
+     "start": 2.755,
+     "end": 3.167
+    }
+   ]
+  },
+  {
+   "id": "tickle",
+   "topic": "tickle",
+   "mood": "silly",
+   "text": "Hee hee hee! That tickles!",
+   "audio": "/voice/luna/tickle.wav",
+   "duration": 1.744,
+   "words": [
+    {
+     "text": "Hee",
+     "start": 0.033,
+     "end": 0.167
+    },
+    {
+     "text": "hee",
+     "start": 0.167,
+     "end": 0.371
+    },
+    {
+     "text": "hee!",
+     "start": 0.371,
+     "end": 0.708
+    },
+    {
+     "text": "That",
+     "start": 0.887,
+     "end": 1.142
+    },
+    {
+     "text": "tickles!",
+     "start": 1.171,
+     "end": 1.683
+    }
+   ]
+  }
+ ],
+ "scout": [
+  {
+   "id": "hello",
+   "topic": "hello",
+   "mood": "happy",
+   "text": "Woof woof! I'm Scout. My nose can sniff out any mystery. What shall we find?",
+   "audio": "/voice/scout/hello.wav",
+   "duration": 5.069,
+   "words": [
+    {
+     "text": "Woof",
+     "start": 0,
+     "end": 0.244
+    },
+    {
+     "text": "woof!",
+     "start": 0.244,
+     "end": 0.664
+    },
+    {
+     "text": "I'm",
+     "start": 0.813,
+     "end": 1.04
+    },
+    {
+     "text": "Scout.",
+     "start": 1.04,
+     "end": 1.516
+    },
+    {
+     "text": "My",
+     "start": 1.661,
+     "end": 1.888
+    },
+    {
+     "text": "nose",
+     "start": 1.888,
+     "end": 2.15
+    },
+    {
+     "text": "can",
+     "start": 2.15,
+     "end": 2.413
+    },
+    {
+     "text": "sniff",
+     "start": 2.413,
+     "end": 2.745
+    },
+    {
+     "text": "out",
+     "start": 2.745,
+     "end": 2.99
+    },
+    {
+     "text": "any",
+     "start": 2.99,
+     "end": 3.208
+    },
+    {
+     "text": "mystery.",
+     "start": 3.208,
+     "end": 3.762
+    },
+    {
+     "text": "What",
+     "start": 3.89,
+     "end": 4.118
+    },
+    {
+     "text": "shall",
+     "start": 4.118,
+     "end": 4.38
+    },
+    {
+     "text": "we",
+     "start": 4.38,
+     "end": 4.52
+    },
+    {
+     "text": "find?",
+     "start": 4.52,
+     "end": 5.008
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "Why did the banana go to the doctor? Because it was not peeling well!",
+   "audio": "/voice/scout/joke.wav",
+   "duration": 3.489,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.008,
+     "end": 0.192
+    },
+    {
+     "text": "did",
+     "start": 0.192,
+     "end": 0.384
+    },
+    {
+     "text": "the",
+     "start": 0.384,
+     "end": 0.498
+    },
+    {
+     "text": "banana",
+     "start": 0.498,
+     "end": 0.83
+    },
+    {
+     "text": "go",
+     "start": 0.83,
+     "end": 1.022
+    },
+    {
+     "text": "to",
+     "start": 1.022,
+     "end": 1.162
+    },
+    {
+     "text": "the",
+     "start": 1.162,
+     "end": 1.25
+    },
+    {
+     "text": "doctor?",
+     "start": 1.25,
+     "end": 1.648
+    },
+    {
+     "text": "Because",
+     "start": 1.774,
+     "end": 2.22
+    },
+    {
+     "text": "it",
+     "start": 2.22,
+     "end": 2.334
+    },
+    {
+     "text": "was",
+     "start": 2.334,
+     "end": 2.561
+    },
+    {
+     "text": "not",
+     "start": 2.561,
+     "end": 2.806
+    },
+    {
+     "text": "peeling",
+     "start": 2.806,
+     "end": 3.138
+    },
+    {
+     "text": "well!",
+     "start": 3.138,
+     "end": 3.459
+    }
+   ]
+  },
+  {
+   "id": "joke2",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "What do you call a sleeping dinosaur? A dino snore!",
+   "audio": "/voice/scout/joke2.wav",
+   "duration": 2.833,
+   "words": [
+    {
+     "text": "What",
+     "start": 0,
+     "end": 0.175
+    },
+    {
+     "text": "do",
+     "start": 0.175,
+     "end": 0.332
+    },
+    {
+     "text": "you",
+     "start": 0.332,
+     "end": 0.533
+    },
+    {
+     "text": "call",
+     "start": 0.533,
+     "end": 0.787
+    },
+    {
+     "text": "a",
+     "start": 0.787,
+     "end": 0.874
+    },
+    {
+     "text": "sleeping",
+     "start": 0.874,
+     "end": 1.338
+    },
+    {
+     "text": "dinosaur?",
+     "start": 1.338,
+     "end": 1.943
+    },
+    {
+     "text": "A",
+     "start": 2.063,
+     "end": 2.161
+    },
+    {
+     "text": "dino",
+     "start": 2.161,
+     "end": 2.431
+    },
+    {
+     "text": "snore!",
+     "start": 2.431,
+     "end": 2.803
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "topic": "story",
+   "mood": "calm",
+   "text": "Once upon a time, a tiny snail wanted to touch the moon. She climbed a very tall hill, and the moon said, hello, little friend!",
+   "audio": "/voice/scout/story.wav",
+   "duration": 7.46,
+   "words": [
+    {
+     "text": "Once",
+     "start": 0.008,
+     "end": 0.288
+    },
+    {
+     "text": "upon",
+     "start": 0.288,
+     "end": 0.611
+    },
+    {
+     "text": "a",
+     "start": 0.611,
+     "end": 0.699
+    },
+    {
+     "text": "time,",
+     "start": 0.699,
+     "end": 1.139
+    },
+    {
+     "text": "a",
+     "start": 1.268,
+     "end": 1.346
+    },
+    {
+     "text": "tiny",
+     "start": 1.346,
+     "end": 1.678
+    },
+    {
+     "text": "snail",
+     "start": 1.678,
+     "end": 2.028
+    },
+    {
+     "text": "wanted",
+     "start": 2.028,
+     "end": 2.404
+    },
+    {
+     "text": "to",
+     "start": 2.404,
+     "end": 2.526
+    },
+    {
+     "text": "touch",
+     "start": 2.526,
+     "end": 2.797
+    },
+    {
+     "text": "the",
+     "start": 2.797,
+     "end": 2.92
+    },
+    {
+     "text": "moon.",
+     "start": 2.92,
+     "end": 3.303
+    },
+    {
+     "text": "She",
+     "start": 3.427,
+     "end": 3.645
+    },
+    {
+     "text": "climbed",
+     "start": 3.645,
+     "end": 4.065
+    },
+    {
+     "text": "a",
+     "start": 4.065,
+     "end": 4.126
+    },
+    {
+     "text": "very",
+     "start": 4.126,
+     "end": 4.397
+    },
+    {
+     "text": "tall",
+     "start": 4.397,
+     "end": 4.659
+    },
+    {
+     "text": "hill,",
+     "start": 4.659,
+     "end": 4.967
+    },
+    {
+     "text": "and",
+     "start": 5.097,
+     "end": 5.311
+    },
+    {
+     "text": "the",
+     "start": 5.311,
+     "end": 5.368
+    },
+    {
+     "text": "moon",
+     "start": 5.368,
+     "end": 5.595
+    },
+    {
+     "text": "said,",
+     "start": 5.595,
+     "end": 5.918
+    },
+    {
+     "text": "hello,",
+     "start": 6.067,
+     "end": 6.492
+    },
+    {
+     "text": "little",
+     "start": 6.644,
+     "end": 6.95
+    },
+    {
+     "text": "friend!",
+     "start": 6.95,
+     "end": 7.393
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "topic": "animal",
+   "mood": "happy",
+   "text": "Did you know? An octopus has three hearts and eight arms. That is a lot of hugs!",
+   "audio": "/voice/scout/animal.wav",
+   "duration": 4.758,
+   "words": [
+    {
+     "text": "Did",
+     "start": 0.008,
+     "end": 0.174
+    },
+    {
+     "text": "you",
+     "start": 0.174,
+     "end": 0.331
+    },
+    {
+     "text": "know?",
+     "start": 0.331,
+     "end": 0.574
+    },
+    {
+     "text": "An",
+     "start": 0.707,
+     "end": 0.926
+    },
+    {
+     "text": "octopus",
+     "start": 0.926,
+     "end": 1.381
+    },
+    {
+     "text": "has",
+     "start": 1.381,
+     "end": 1.582
+    },
+    {
+     "text": "three",
+     "start": 1.582,
+     "end": 1.809
+    },
+    {
+     "text": "hearts",
+     "start": 1.809,
+     "end": 2.133
+    },
+    {
+     "text": "and",
+     "start": 2.133,
+     "end": 2.404
+    },
+    {
+     "text": "eight",
+     "start": 2.404,
+     "end": 2.649
+    },
+    {
+     "text": "arms.",
+     "start": 2.649,
+     "end": 3.139
+    },
+    {
+     "text": "That",
+     "start": 3.295,
+     "end": 3.601
+    },
+    {
+     "text": "is",
+     "start": 3.601,
+     "end": 3.794
+    },
+    {
+     "text": "a",
+     "start": 3.794,
+     "end": 3.855
+    },
+    {
+     "text": "lot",
+     "start": 3.855,
+     "end": 4.123
+    },
+    {
+     "text": "of",
+     "start": 4.126,
+     "end": 4.266
+    },
+    {
+     "text": "hugs!",
+     "start": 4.266,
+     "end": 4.697
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "topic": "count",
+   "mood": "happy",
+   "text": "Let's count together! One, two, three, four, five. Wow, you did it!",
+   "audio": "/voice/scout/count.wav",
+   "duration": 4.888,
+   "words": [
+    {
+     "text": "Let's",
+     "start": 0,
+     "end": 0.245
+    },
+    {
+     "text": "count",
+     "start": 0.245,
+     "end": 0.559
+    },
+    {
+     "text": "together!",
+     "start": 0.559,
+     "end": 0.984
+    },
+    {
+     "text": "One,",
+     "start": 1.111,
+     "end": 1.516
+    },
+    {
+     "text": "two,",
+     "start": 1.644,
+     "end": 2.025
+    },
+    {
+     "text": "three,",
+     "start": 2.16,
+     "end": 2.549
+    },
+    {
+     "text": "four,",
+     "start": 2.667,
+     "end": 3.033
+    },
+    {
+     "text": "five.",
+     "start": 3.156,
+     "end": 3.574
+    },
+    {
+     "text": "Wow,",
+     "start": 3.707,
+     "end": 4.074
+    },
+    {
+     "text": "you",
+     "start": 4.205,
+     "end": 4.371
+    },
+    {
+     "text": "did",
+     "start": 4.371,
+     "end": 4.581
+    },
+    {
+     "text": "it!",
+     "start": 4.581,
+     "end": 4.828
+    }
+   ]
+  },
+  {
+   "id": "chat1",
+   "topic": "chat",
+   "mood": "happy",
+   "text": "Ooh, that is a great question! Let me think about it with you.",
+   "audio": "/voice/scout/chat1.wav",
+   "duration": 3.653,
+   "words": [
+    {
+     "text": "Ooh,",
+     "start": 0,
+     "end": 0.205
+    },
+    {
+     "text": "that",
+     "start": 0.342,
+     "end": 0.638
+    },
+    {
+     "text": "is",
+     "start": 0.638,
+     "end": 0.813
+    },
+    {
+     "text": "a",
+     "start": 0.813,
+     "end": 0.874
+    },
+    {
+     "text": "great",
+     "start": 0.874,
+     "end": 1.163
+    },
+    {
+     "text": "question!",
+     "start": 1.163,
+     "end": 1.779
+    },
+    {
+     "text": "Let",
+     "start": 1.897,
+     "end": 2.177
+    },
+    {
+     "text": "me",
+     "start": 2.177,
+     "end": 2.291
+    },
+    {
+     "text": "think",
+     "start": 2.291,
+     "end": 2.614
+    },
+    {
+     "text": "about",
+     "start": 2.614,
+     "end": 2.964
+    },
+    {
+     "text": "it",
+     "start": 2.964,
+     "end": 3.086
+    },
+    {
+     "text": "with",
+     "start": 3.086,
+     "end": 3.27
+    },
+    {
+     "text": "you.",
+     "start": 3.27,
+     "end": 3.615
+    }
+   ]
+  },
+  {
+   "id": "chat2",
+   "topic": "chat",
+   "mood": "calm",
+   "text": "I love talking with you. Tell me more about your day!",
+   "audio": "/voice/scout/chat2.wav",
+   "duration": 2.655,
+   "words": [
+    {
+     "text": "I",
+     "start": 0,
+     "end": 0.061
+    },
+    {
+     "text": "love",
+     "start": 0.061,
+     "end": 0.262
+    },
+    {
+     "text": "talking",
+     "start": 0.262,
+     "end": 0.621
+    },
+    {
+     "text": "with",
+     "start": 0.621,
+     "end": 0.778
+    },
+    {
+     "text": "you.",
+     "start": 0.778,
+     "end": 1.123
+    },
+    {
+     "text": "Tell",
+     "start": 1.259,
+     "end": 1.442
+    },
+    {
+     "text": "me",
+     "start": 1.442,
+     "end": 1.582
+    },
+    {
+     "text": "more",
+     "start": 1.582,
+     "end": 1.845
+    },
+    {
+     "text": "about",
+     "start": 1.845,
+     "end": 2.194
+    },
+    {
+     "text": "your",
+     "start": 2.194,
+     "end": 2.317
+    },
+    {
+     "text": "day!",
+     "start": 2.317,
+     "end": 2.623
+    }
+   ]
+  },
+  {
+   "id": "tickle",
+   "topic": "tickle",
+   "mood": "silly",
+   "text": "Hee hee hee! That tickles!",
+   "audio": "/voice/scout/tickle.wav",
+   "duration": 1.543,
+   "words": [
+    {
+     "text": "Hee",
+     "start": 0.049,
+     "end": 0.154
+    },
+    {
+     "text": "hee",
+     "start": 0.154,
+     "end": 0.303
+    },
+    {
+     "text": "hee!",
+     "start": 0.303,
+     "end": 0.541
+    },
+    {
+     "text": "That",
+     "start": 0.722,
+     "end": 0.984
+    },
+    {
+     "text": "tickles!",
+     "start": 1.011,
+     "end": 1.492
+    }
+   ]
+  }
+ ],
+ "truffle": [
+  {
+   "id": "hello",
+   "topic": "hello",
+   "mood": "happy",
+   "text": "Oink oink! I'm Truffle. I grow the biggest carrots in the garden. Want to help?",
+   "audio": "/voice/truffle/hello.wav",
+   "duration": 4.776,
+   "words": [
+    {
+     "text": "Oink",
+     "start": 0,
+     "end": 0.187
+    },
+    {
+     "text": "oink!",
+     "start": 0.187,
+     "end": 0.675
+    },
+    {
+     "text": "I'm",
+     "start": 0.88,
+     "end": 1.058
+    },
+    {
+     "text": "Truffle.",
+     "start": 1.058,
+     "end": 1.65
+    },
+    {
+     "text": "I",
+     "start": 1.769,
+     "end": 1.914
+    },
+    {
+     "text": "grow",
+     "start": 1.914,
+     "end": 2.142
+    },
+    {
+     "text": "the",
+     "start": 2.142,
+     "end": 2.222
+    },
+    {
+     "text": "biggest",
+     "start": 2.222,
+     "end": 2.631
+    },
+    {
+     "text": "carrots",
+     "start": 2.631,
+     "end": 3.031
+    },
+    {
+     "text": "in",
+     "start": 3.031,
+     "end": 3.138
+    },
+    {
+     "text": "the",
+     "start": 3.138,
+     "end": 3.2
+    },
+    {
+     "text": "garden.",
+     "start": 3.2,
+     "end": 3.725
+    },
+    {
+     "text": "Want",
+     "start": 3.858,
+     "end": 4.133
+    },
+    {
+     "text": "to",
+     "start": 4.133,
+     "end": 4.231
+    },
+    {
+     "text": "help?",
+     "start": 4.231,
+     "end": 4.658
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "Why did the banana go to the doctor? Because it was not peeling well!",
+   "audio": "/voice/truffle/joke.wav",
+   "duration": 3.439,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.008,
+     "end": 0.15
+    },
+    {
+     "text": "did",
+     "start": 0.15,
+     "end": 0.329
+    },
+    {
+     "text": "the",
+     "start": 0.329,
+     "end": 0.391
+    },
+    {
+     "text": "banana",
+     "start": 0.391,
+     "end": 0.782
+    },
+    {
+     "text": "go",
+     "start": 0.782,
+     "end": 0.988
+    },
+    {
+     "text": "to",
+     "start": 0.988,
+     "end": 1.066
+    },
+    {
+     "text": "the",
+     "start": 1.066,
+     "end": 1.147
+    },
+    {
+     "text": "doctor?",
+     "start": 1.147,
+     "end": 1.658
+    },
+    {
+     "text": "Because",
+     "start": 1.795,
+     "end": 2.171
+    },
+    {
+     "text": "it",
+     "start": 2.171,
+     "end": 2.257
+    },
+    {
+     "text": "was",
+     "start": 2.257,
+     "end": 2.418
+    },
+    {
+     "text": "not",
+     "start": 2.418,
+     "end": 2.631
+    },
+    {
+     "text": "peeling",
+     "start": 2.631,
+     "end": 2.995
+    },
+    {
+     "text": "well!",
+     "start": 2.995,
+     "end": 3.4
+    }
+   ]
+  },
+  {
+   "id": "joke2",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "What do you call a sleeping dinosaur? A dino snore!",
+   "audio": "/voice/truffle/joke2.wav",
+   "duration": 2.907,
+   "words": [
+    {
+     "text": "What",
+     "start": 0.008,
+     "end": 0.159
+    },
+    {
+     "text": "do",
+     "start": 0.159,
+     "end": 0.311
+    },
+    {
+     "text": "you",
+     "start": 0.311,
+     "end": 0.408
+    },
+    {
+     "text": "call",
+     "start": 0.408,
+     "end": 0.675
+    },
+    {
+     "text": "a",
+     "start": 0.675,
+     "end": 0.737
+    },
+    {
+     "text": "sleeping",
+     "start": 0.737,
+     "end": 1.182
+    },
+    {
+     "text": "dinosaur?",
+     "start": 1.182,
+     "end": 1.85
+    },
+    {
+     "text": "A",
+     "start": 1.991,
+     "end": 2.053
+    },
+    {
+     "text": "dino",
+     "start": 2.053,
+     "end": 2.435
+    },
+    {
+     "text": "snore!",
+     "start": 2.435,
+     "end": 2.883
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "topic": "story",
+   "mood": "calm",
+   "text": "Once upon a time, a tiny snail wanted to touch the moon. She climbed a very tall hill, and the moon said, hello, little friend!",
+   "audio": "/voice/truffle/story.wav",
+   "duration": 7.541,
+   "words": [
+    {
+     "text": "Once",
+     "start": 0.008,
+     "end": 0.24
+    },
+    {
+     "text": "upon",
+     "start": 0.24,
+     "end": 0.507
+    },
+    {
+     "text": "a",
+     "start": 0.507,
+     "end": 0.56
+    },
+    {
+     "text": "time,",
+     "start": 0.56,
+     "end": 1.092
+    },
+    {
+     "text": "a",
+     "start": 1.191,
+     "end": 1.244
+    },
+    {
+     "text": "tiny",
+     "start": 1.244,
+     "end": 1.644
+    },
+    {
+     "text": "snail",
+     "start": 1.644,
+     "end": 2.001
+    },
+    {
+     "text": "wanted",
+     "start": 2.001,
+     "end": 2.32
+    },
+    {
+     "text": "to",
+     "start": 2.32,
+     "end": 2.41
+    },
+    {
+     "text": "touch",
+     "start": 2.41,
+     "end": 2.719
+    },
+    {
+     "text": "the",
+     "start": 2.719,
+     "end": 2.817
+    },
+    {
+     "text": "moon.",
+     "start": 2.817,
+     "end": 3.25
+    },
+    {
+     "text": "She",
+     "start": 3.395,
+     "end": 3.583
+    },
+    {
+     "text": "climbed",
+     "start": 3.583,
+     "end": 3.928
+    },
+    {
+     "text": "a",
+     "start": 3.928,
+     "end": 3.982
+    },
+    {
+     "text": "very",
+     "start": 3.982,
+     "end": 4.275
+    },
+    {
+     "text": "tall",
+     "start": 4.275,
+     "end": 4.55
+    },
+    {
+     "text": "hill,",
+     "start": 4.55,
+     "end": 4.942
+    },
+    {
+     "text": "and",
+     "start": 5.084,
+     "end": 5.199
+    },
+    {
+     "text": "the",
+     "start": 5.199,
+     "end": 5.27
+    },
+    {
+     "text": "moon",
+     "start": 5.27,
+     "end": 5.528
+    },
+    {
+     "text": "said,",
+     "start": 5.528,
+     "end": 5.942
+    },
+    {
+     "text": "hello,",
+     "start": 6.098,
+     "end": 6.6
+    },
+    {
+     "text": "little",
+     "start": 6.72,
+     "end": 6.977
+    },
+    {
+     "text": "friend!",
+     "start": 6.977,
+     "end": 7.492
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "topic": "animal",
+   "mood": "happy",
+   "text": "Did you know? An octopus has three hearts and eight arms. That is a lot of hugs!",
+   "audio": "/voice/truffle/animal.wav",
+   "duration": 4.091,
+   "words": [
+    {
+     "text": "Did",
+     "start": 0.017,
+     "end": 0.168
+    },
+    {
+     "text": "you",
+     "start": 0.168,
+     "end": 0.265
+    },
+    {
+     "text": "know?",
+     "start": 0.265,
+     "end": 0.658
+    },
+    {
+     "text": "An",
+     "start": 0.808,
+     "end": 0.924
+    },
+    {
+     "text": "octopus",
+     "start": 0.924,
+     "end": 1.403
+    },
+    {
+     "text": "has",
+     "start": 1.403,
+     "end": 1.581
+    },
+    {
+     "text": "three",
+     "start": 1.581,
+     "end": 1.794
+    },
+    {
+     "text": "hearts",
+     "start": 1.794,
+     "end": 2.141
+    },
+    {
+     "text": "and",
+     "start": 2.141,
+     "end": 2.224
+    },
+    {
+     "text": "eight",
+     "start": 2.224,
+     "end": 2.399
+    },
+    {
+     "text": "arms.",
+     "start": 2.399,
+     "end": 2.825
+    },
+    {
+     "text": "That",
+     "start": 2.985,
+     "end": 3.163
+    },
+    {
+     "text": "is",
+     "start": 3.163,
+     "end": 3.297
+    },
+    {
+     "text": "a",
+     "start": 3.297,
+     "end": 3.341
+    },
+    {
+     "text": "lot",
+     "start": 3.341,
+     "end": 3.528
+    },
+    {
+     "text": "of",
+     "start": 3.528,
+     "end": 3.599
+    },
+    {
+     "text": "hugs!",
+     "start": 3.599,
+     "end": 4.05
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "topic": "count",
+   "mood": "happy",
+   "text": "Let's count together! One, two, three, four, five. Wow, you did it!",
+   "audio": "/voice/truffle/count.wav",
+   "duration": 5.525,
+   "words": [
+    {
+     "text": "Let's",
+     "start": 0.008,
+     "end": 0.239
+    },
+    {
+     "text": "count",
+     "start": 0.239,
+     "end": 0.524
+    },
+    {
+     "text": "together!",
+     "start": 0.524,
+     "end": 1.067
+    },
+    {
+     "text": "One,",
+     "start": 1.208,
+     "end": 1.65
+    },
+    {
+     "text": "two,",
+     "start": 1.786,
+     "end": 2.225
+    },
+    {
+     "text": "three,",
+     "start": 2.357,
+     "end": 2.883
+    },
+    {
+     "text": "four,",
+     "start": 3.024,
+     "end": 3.492
+    },
+    {
+     "text": "five.",
+     "start": 3.626,
+     "end": 4.117
+    },
+    {
+     "text": "Wow,",
+     "start": 4.248,
+     "end": 4.742
+    },
+    {
+     "text": "you",
+     "start": 4.853,
+     "end": 4.951
+    },
+    {
+     "text": "did",
+     "start": 4.951,
+     "end": 5.12
+    },
+    {
+     "text": "it!",
+     "start": 5.12,
+     "end": 5.475
+    }
+   ]
+  },
+  {
+   "id": "chat1",
+   "topic": "chat",
+   "mood": "happy",
+   "text": "Ooh, that is a great question! Let me think about it with you.",
+   "audio": "/voice/truffle/chat1.wav",
+   "duration": 3.217,
+   "words": [
+    {
+     "text": "Ooh,",
+     "start": 0.008,
+     "end": 0.3
+    },
+    {
+     "text": "that",
+     "start": 0.399,
+     "end": 0.55
+    },
+    {
+     "text": "is",
+     "start": 0.55,
+     "end": 0.666
+    },
+    {
+     "text": "a",
+     "start": 0.666,
+     "end": 0.701
+    },
+    {
+     "text": "great",
+     "start": 0.701,
+     "end": 0.986
+    },
+    {
+     "text": "question!",
+     "start": 0.986,
+     "end": 1.592
+    },
+    {
+     "text": "Let",
+     "start": 1.715,
+     "end": 1.973
+    },
+    {
+     "text": "me",
+     "start": 1.973,
+     "end": 2.062
+    },
+    {
+     "text": "think",
+     "start": 2.062,
+     "end": 2.337
+    },
+    {
+     "text": "about",
+     "start": 2.337,
+     "end": 2.588
+    },
+    {
+     "text": "it",
+     "start": 2.588,
+     "end": 2.693
+    },
+    {
+     "text": "with",
+     "start": 2.693,
+     "end": 2.845
+    },
+    {
+     "text": "you.",
+     "start": 2.845,
+     "end": 3.192
+    }
+   ]
+  },
+  {
+   "id": "chat2",
+   "topic": "chat",
+   "mood": "calm",
+   "text": "I love talking with you. Tell me more about your day!",
+   "audio": "/voice/truffle/chat2.wav",
+   "duration": 2.791,
+   "words": [
+    {
+     "text": "I",
+     "start": 0.008,
+     "end": 0.115
+    },
+    {
+     "text": "love",
+     "start": 0.115,
+     "end": 0.31
+    },
+    {
+     "text": "talking",
+     "start": 0.31,
+     "end": 0.737
+    },
+    {
+     "text": "with",
+     "start": 0.737,
+     "end": 0.898
+    },
+    {
+     "text": "you.",
+     "start": 0.898,
+     "end": 1.25
+    },
+    {
+     "text": "Tell",
+     "start": 1.378,
+     "end": 1.608
+    },
+    {
+     "text": "me",
+     "start": 1.608,
+     "end": 1.752
+    },
+    {
+     "text": "more",
+     "start": 1.752,
+     "end": 2.009
+    },
+    {
+     "text": "about",
+     "start": 2.009,
+     "end": 2.257
+    },
+    {
+     "text": "your",
+     "start": 2.257,
+     "end": 2.337
+    },
+    {
+     "text": "day!",
+     "start": 2.337,
+     "end": 2.758
+    }
+   ]
+  },
+  {
+   "id": "tickle",
+   "topic": "tickle",
+   "mood": "silly",
+   "text": "Hee hee hee! That tickles!",
+   "audio": "/voice/truffle/tickle.wav",
+   "duration": 1.636,
+   "words": [
+    {
+     "text": "Hee",
+     "start": 0.042,
+     "end": 0.184
+    },
+    {
+     "text": "hee",
+     "start": 0.184,
+     "end": 0.371
+    },
+    {
+     "text": "hee!",
+     "start": 0.371,
+     "end": 0.7
+    },
+    {
+     "text": "That",
+     "start": 0.869,
+     "end": 1.083
+    },
+    {
+     "text": "tickles!",
+     "start": 1.099,
+     "end": 1.6
+    }
+   ]
+  }
+ ],
+ "maya": [
+  {
+   "id": "hello",
+   "topic": "hello",
+   "mood": "happy",
+   "text": "Hi! I'm Maya, your cartoon friend. I love drawing and dancing. What do you love?",
+   "audio": "/voice/maya/hello.wav",
+   "duration": 4.937,
+   "words": [
+    {
+     "text": "Hi!",
+     "start": 0.025,
+     "end": 0.358
+    },
+    {
+     "text": "I'm",
+     "start": 0.523,
+     "end": 0.718
+    },
+    {
+     "text": "Maya,",
+     "start": 0.718,
+     "end": 1.183
+    },
+    {
+     "text": "your",
+     "start": 1.342,
+     "end": 1.467
+    },
+    {
+     "text": "cartoon",
+     "start": 1.467,
+     "end": 1.963
+    },
+    {
+     "text": "friend.",
+     "start": 1.963,
+     "end": 2.392
+    },
+    {
+     "text": "I",
+     "start": 2.567,
+     "end": 2.683
+    },
+    {
+     "text": "love",
+     "start": 2.683,
+     "end": 2.896
+    },
+    {
+     "text": "drawing",
+     "start": 2.896,
+     "end": 3.207
+    },
+    {
+     "text": "and",
+     "start": 3.207,
+     "end": 3.34
+    },
+    {
+     "text": "dancing.",
+     "start": 3.34,
+     "end": 3.867
+    },
+    {
+     "text": "What",
+     "start": 4.034,
+     "end": 4.238
+    },
+    {
+     "text": "do",
+     "start": 4.238,
+     "end": 4.407
+    },
+    {
+     "text": "you",
+     "start": 4.407,
+     "end": 4.576
+    },
+    {
+     "text": "love?",
+     "start": 4.576,
+     "end": 4.875
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "Why did the banana go to the doctor? Because it was not peeling well!",
+   "audio": "/voice/maya/joke.wav",
+   "duration": 3.502,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.008,
+     "end": 0.151
+    },
+    {
+     "text": "did",
+     "start": 0.151,
+     "end": 0.337
+    },
+    {
+     "text": "the",
+     "start": 0.337,
+     "end": 0.41
+    },
+    {
+     "text": "banana",
+     "start": 0.41,
+     "end": 0.809
+    },
+    {
+     "text": "go",
+     "start": 0.809,
+     "end": 0.995
+    },
+    {
+     "text": "to",
+     "start": 0.995,
+     "end": 1.12
+    },
+    {
+     "text": "the",
+     "start": 1.12,
+     "end": 1.226
+    },
+    {
+     "text": "doctor?",
+     "start": 1.226,
+     "end": 1.783
+    },
+    {
+     "text": "Because",
+     "start": 1.92,
+     "end": 2.266
+    },
+    {
+     "text": "it",
+     "start": 2.266,
+     "end": 2.382
+    },
+    {
+     "text": "was",
+     "start": 2.382,
+     "end": 2.551
+    },
+    {
+     "text": "not",
+     "start": 2.551,
+     "end": 2.764
+    },
+    {
+     "text": "peeling",
+     "start": 2.764,
+     "end": 3.11
+    },
+    {
+     "text": "well!",
+     "start": 3.11,
+     "end": 3.458
+    }
+   ]
+  },
+  {
+   "id": "joke2",
+   "topic": "joke",
+   "mood": "silly",
+   "text": "What do you call a sleeping dinosaur? A dino snore!",
+   "audio": "/voice/maya/joke2.wav",
+   "duration": 3.087,
+   "words": [
+    {
+     "text": "What",
+     "start": 0,
+     "end": 0.116
+    },
+    {
+     "text": "do",
+     "start": 0.116,
+     "end": 0.285
+    },
+    {
+     "text": "you",
+     "start": 0.285,
+     "end": 0.409
+    },
+    {
+     "text": "call",
+     "start": 0.409,
+     "end": 0.702
+    },
+    {
+     "text": "a",
+     "start": 0.702,
+     "end": 0.764
+    },
+    {
+     "text": "sleeping",
+     "start": 0.764,
+     "end": 1.218
+    },
+    {
+     "text": "dinosaur?",
+     "start": 1.218,
+     "end": 1.917
+    },
+    {
+     "text": "A",
+     "start": 2.045,
+     "end": 2.134
+    },
+    {
+     "text": "dino",
+     "start": 2.134,
+     "end": 2.542
+    },
+    {
+     "text": "snore!",
+     "start": 2.542,
+     "end": 3.042
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "topic": "story",
+   "mood": "calm",
+   "text": "Once upon a time, a tiny snail wanted to touch the moon. She climbed a very tall hill, and the moon said, hello, little friend!",
+   "audio": "/voice/maya/story.wav",
+   "duration": 7.411,
+   "words": [
+    {
+     "text": "Once",
+     "start": 0.008,
+     "end": 0.231
+    },
+    {
+     "text": "upon",
+     "start": 0.231,
+     "end": 0.515
+    },
+    {
+     "text": "a",
+     "start": 0.515,
+     "end": 0.595
+    },
+    {
+     "text": "time,",
+     "start": 0.595,
+     "end": 1.1
+    },
+    {
+     "text": "a",
+     "start": 1.244,
+     "end": 1.324
+    },
+    {
+     "text": "tiny",
+     "start": 1.324,
+     "end": 1.662
+    },
+    {
+     "text": "snail",
+     "start": 1.662,
+     "end": 1.982
+    },
+    {
+     "text": "wanted",
+     "start": 1.982,
+     "end": 2.337
+    },
+    {
+     "text": "to",
+     "start": 2.337,
+     "end": 2.435
+    },
+    {
+     "text": "touch",
+     "start": 2.435,
+     "end": 2.746
+    },
+    {
+     "text": "the",
+     "start": 2.746,
+     "end": 2.826
+    },
+    {
+     "text": "moon.",
+     "start": 2.826,
+     "end": 3.192
+    },
+    {
+     "text": "She",
+     "start": 3.341,
+     "end": 3.546
+    },
+    {
+     "text": "climbed",
+     "start": 3.546,
+     "end": 3.919
+    },
+    {
+     "text": "a",
+     "start": 3.919,
+     "end": 3.982
+    },
+    {
+     "text": "very",
+     "start": 3.982,
+     "end": 4.275
+    },
+    {
+     "text": "tall",
+     "start": 4.275,
+     "end": 4.55
+    },
+    {
+     "text": "hill,",
+     "start": 4.55,
+     "end": 4.875
+    },
+    {
+     "text": "and",
+     "start": 5.021,
+     "end": 5.128
+    },
+    {
+     "text": "the",
+     "start": 5.128,
+     "end": 5.208
+    },
+    {
+     "text": "moon",
+     "start": 5.208,
+     "end": 5.448
+    },
+    {
+     "text": "said,",
+     "start": 5.448,
+     "end": 5.817
+    },
+    {
+     "text": "hello,",
+     "start": 5.99,
+     "end": 6.508
+    },
+    {
+     "text": "little",
+     "start": 6.657,
+     "end": 6.924
+    },
+    {
+     "text": "friend!",
+     "start": 6.924,
+     "end": 7.342
+    }
+   ]
+  },
+  {
+   "id": "animal",
+   "topic": "animal",
+   "mood": "happy",
+   "text": "Did you know? An octopus has three hearts and eight arms. That is a lot of hugs!",
+   "audio": "/voice/maya/animal.wav",
+   "duration": 4.212,
+   "words": [
+    {
+     "text": "Did",
+     "start": 0,
+     "end": 0.107
+    },
+    {
+     "text": "you",
+     "start": 0.107,
+     "end": 0.213
+    },
+    {
+     "text": "know?",
+     "start": 0.213,
+     "end": 0.6
+    },
+    {
+     "text": "An",
+     "start": 0.738,
+     "end": 0.889
+    },
+    {
+     "text": "octopus",
+     "start": 0.889,
+     "end": 1.413
+    },
+    {
+     "text": "has",
+     "start": 1.413,
+     "end": 1.592
+    },
+    {
+     "text": "three",
+     "start": 1.592,
+     "end": 1.787
+    },
+    {
+     "text": "hearts",
+     "start": 1.787,
+     "end": 2.071
+    },
+    {
+     "text": "and",
+     "start": 2.071,
+     "end": 2.197
+    },
+    {
+     "text": "eight",
+     "start": 2.197,
+     "end": 2.373
+    },
+    {
+     "text": "arms.",
+     "start": 2.373,
+     "end": 2.867
+    },
+    {
+     "text": "That",
+     "start": 3.023,
+     "end": 3.191
+    },
+    {
+     "text": "is",
+     "start": 3.191,
+     "end": 3.315
+    },
+    {
+     "text": "a",
+     "start": 3.315,
+     "end": 3.36
+    },
+    {
+     "text": "lot",
+     "start": 3.36,
+     "end": 3.573
+    },
+    {
+     "text": "of",
+     "start": 3.573,
+     "end": 3.662
+    },
+    {
+     "text": "hugs!",
+     "start": 3.662,
+     "end": 4.158
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "topic": "count",
+   "mood": "happy",
+   "text": "Let's count together! One, two, three, four, five. Wow, you did it!",
+   "audio": "/voice/maya/count.wav",
+   "duration": 5.081,
+   "words": [
+    {
+     "text": "Let's",
+     "start": 0.008,
+     "end": 0.195
+    },
+    {
+     "text": "count",
+     "start": 0.195,
+     "end": 0.488
+    },
+    {
+     "text": "together!",
+     "start": 0.488,
+     "end": 0.992
+    },
+    {
+     "text": "One,",
+     "start": 1.128,
+     "end": 1.55
+    },
+    {
+     "text": "two,",
+     "start": 1.697,
+     "end": 2.117
+    },
+    {
+     "text": "three,",
+     "start": 2.257,
+     "end": 2.692
+    },
+    {
+     "text": "four,",
+     "start": 2.844,
+     "end": 3.233
+    },
+    {
+     "text": "five.",
+     "start": 3.368,
+     "end": 3.792
+    },
+    {
+     "text": "Wow,",
+     "start": 3.973,
+     "end": 4.4
+    },
+    {
+     "text": "you",
+     "start": 4.542,
+     "end": 4.657
+    },
+    {
+     "text": "did",
+     "start": 4.657,
+     "end": 4.817
+    },
+    {
+     "text": "it!",
+     "start": 4.817,
+     "end": 4.983
+    }
+   ]
+  },
+  {
+   "id": "chat1",
+   "topic": "chat",
+   "mood": "happy",
+   "text": "Ooh, that is a great question! Let me think about it with you.",
+   "audio": "/voice/maya/chat1.wav",
+   "duration": 3.234,
+   "words": [
+    {
+     "text": "Ooh,",
+     "start": 0.008,
+     "end": 0.267
+    },
+    {
+     "text": "that",
+     "start": 0.408,
+     "end": 0.559
+    },
+    {
+     "text": "is",
+     "start": 0.559,
+     "end": 0.684
+    },
+    {
+     "text": "a",
+     "start": 0.684,
+     "end": 0.737
+    },
+    {
+     "text": "great",
+     "start": 0.737,
+     "end": 1.004
+    },
+    {
+     "text": "question!",
+     "start": 1.004,
+     "end": 1.583
+    },
+    {
+     "text": "Let",
+     "start": 1.724,
+     "end": 1.946
+    },
+    {
+     "text": "me",
+     "start": 1.946,
+     "end": 2.079
+    },
+    {
+     "text": "think",
+     "start": 2.079,
+     "end": 2.355
+    },
+    {
+     "text": "about",
+     "start": 2.355,
+     "end": 2.604
+    },
+    {
+     "text": "it",
+     "start": 2.604,
+     "end": 2.711
+    },
+    {
+     "text": "with",
+     "start": 2.711,
+     "end": 2.888
+    },
+    {
+     "text": "you.",
+     "start": 2.888,
+     "end": 3.192
+    }
+   ]
+  },
+  {
+   "id": "chat2",
+   "topic": "chat",
+   "mood": "calm",
+   "text": "I love talking with you. Tell me more about your day!",
+   "audio": "/voice/maya/chat2.wav",
+   "duration": 2.714,
+   "words": [
+    {
+     "text": "I",
+     "start": 0.008,
+     "end": 0.053
+    },
+    {
+     "text": "love",
+     "start": 0.053,
+     "end": 0.248
+    },
+    {
+     "text": "talking",
+     "start": 0.248,
+     "end": 0.666
+    },
+    {
+     "text": "with",
+     "start": 0.666,
+     "end": 0.826
+    },
+    {
+     "text": "you.",
+     "start": 0.826,
+     "end": 1.142
+    },
+    {
+     "text": "Tell",
+     "start": 1.275,
+     "end": 1.502
+    },
+    {
+     "text": "me",
+     "start": 1.502,
+     "end": 1.653
+    },
+    {
+     "text": "more",
+     "start": 1.653,
+     "end": 1.884
+    },
+    {
+     "text": "about",
+     "start": 1.884,
+     "end": 2.178
+    },
+    {
+     "text": "your",
+     "start": 2.178,
+     "end": 2.275
+    },
+    {
+     "text": "day!",
+     "start": 2.275,
+     "end": 2.667
+    }
+   ]
+  },
+  {
+   "id": "tickle",
+   "topic": "tickle",
+   "mood": "silly",
+   "text": "Hee hee hee! That tickles!",
+   "audio": "/voice/maya/tickle.wav",
+   "duration": 1.532,
+   "words": [
+    {
+     "text": "Hee",
+     "start": 0.033,
+     "end": 0.14
+    },
+    {
+     "text": "hee",
+     "start": 0.14,
+     "end": 0.3
+    },
+    {
+     "text": "hee!",
+     "start": 0.3,
+     "end": 0.617
+    },
+    {
+     "text": "That",
+     "start": 0.771,
+     "end": 0.958
+    },
+    {
+     "text": "tickles!",
+     "start": 0.958,
+     "end": 1.483
+    }
+   ]
+  }
+ ]
+}
